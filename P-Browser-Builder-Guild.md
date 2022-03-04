@@ -1,4 +1,4 @@
-## Install P Browser Builder (Beta 0.3.0 and later)(Not release yet)
+## Install P Browser Builder (Beta 0.3.0 and later)(Not released yet)
 ### Download P Browser Builder
 You can [download](https://github.com/Pavich7/P-Browser-Builder/releases) the latest release here.
 ### Install P Browser Builder
