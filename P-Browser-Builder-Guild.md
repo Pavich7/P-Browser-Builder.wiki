@@ -17,3 +17,7 @@ After running Post-Installer, In the last step, you will be asked for running P 
 If you see the congratulations text that is the sign that you have completed the installation, click Complete to run the builder!
 ### Most Founded User Problem
 If you are running an older version and need to update, you will need to uninstall the older version first by running Uninstall P Browser Builder.exe, then run the downloaded installer again.
+## Building a P Browser App from P Browser Builder
+This guide is unfinished yet.
+## Customizing your P Browser App
+This guide is unfinished yet.
