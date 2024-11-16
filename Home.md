@@ -1,2 +1,2 @@
-### **Welcome to the P Browser Builder wiki!** 
-You can find Builder guide here.
+### **Welcome to wiki!** 
+You can find P Browser Builder guide here.
