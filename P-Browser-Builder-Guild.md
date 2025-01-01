@@ -7,9 +7,6 @@ Open Install.P.Browser.Builder.exe and follow installer instructions. You may be
 After running P Browser Builder for the first time, you might need to install the builder resources. \
 Click on the Install button under the notification box. After it finishes restarting P Browser Builder \
 Congratulations! You have successfully installed P Browser Builder.
-### Most Founded User Problem
-You may have forgotten your installation location. Please remember your installation location. \
-(Run the installer again will show your installation location)
 ## Install P Browser Builder (Only Beta 0.2.1 and earlier)
 ### Download P Browser Builder
 You can [download](https://github.com/Pavich7/P-Browser-Builder/releases) the latest release here.
