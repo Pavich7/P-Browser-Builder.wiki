@@ -1,48 +1,62 @@
-# Customizing your P Browser App
-In this guide are focused on customizing P Browser App. \
-There are a lot of customization in Builder to customize your app and play with it.
+# Customizing Your P Browser App
+
+This guide focuses on customizing the P Browser App. There are numerous options in Builder to personalize your app and experiment with it.
+
 ## Properties
-This section is main section and some required to build your app like Websites URL and Application name.
-### Websites URL
-URL to your websites. (eg. https://www.google.com/)
-### Application name
-This is the app name and will show in Title, App name in explorer, Project name.
-### Application icons
-Your application icon. (Required .ico files) \
-You can convert it from many websites. \
-https://www.icoconverter.com/ \
-https://cloudconvert.com/ico-converter \
-etc.
-### Offline websites
-Introduced in Builder 9.2 Provide offline websites support. \
-This websites store in local files and will load when your websites is down or client disconnected. \
-Required folder with index.html inside.
+
+This is the main section, and some options here are required to build your app, such as the Website URL and Application name.
+
+### Website URL
+The URL of your website (e.g., https://www.google.com/).
+
+### Application Name
+This is the app name and will appear in the title, app name in the explorer, and project name.
+
+### Application Icons
+Your application icon (required in `.ico` format).  
+You can convert files using various websites, such as:
+- [icoconverter.com](https://www.icoconverter.com/)
+- [cloudconvert.com](https://cloudconvert.com/ico-converter)
+
+### Offline Websites
+Introduced in Builder 9.2, this feature provides offline website support.  
+These websites are stored in local files and will load when your website is down or the client is disconnected.  
+A folder with an `index.html` file inside is required.
+
 ### Welcome Message
-Set a message and show message box when user run in first time.
+Set a custom message to display in a message box when the user runs the app for the first time.
 
 > [!NOTE]
-> This feature will not run in Test App.
+> This feature will not work in the Test App.
 
-You can enable and customize following text...
+You can enable and customize the following options:
 - Message Title
-- Message Descriptions
-- Message Box Icon \
-Information or Warning \
-Required Builder 9.3 or later.
+- Message Description
+- Message Box Icon (Information or Warning)  
+  *Requires Builder 9.3 or later.*
+
 ## Browser
-This section are the Chromium tweaks.
-### Disable browser context menu
-Disable context menu in app (aka. Right click menu).
-### Custom user agent
-You can customize Browser User Agent for better websites detection if your website can detect user agent.
+
+This section includes tweaks for the Chromium browser.
+
+### Disable Browser Context Menu
+Disable the context menu in the app (also known as the right-click menu).
+
+### Custom User Agent
+Customize the browser's user agent for better website detection, especially if your website relies on user agent identification.
+
 ## Window
-This section are about app window customizations.
+
+This section focuses on app window customizations.
+
 ### Sizes
-Set window sizes at start up.
+Set the initial window size.
+
 ### Opacity
-Set window opacity.
+Adjust the window's opacity.
+
 ### Style
-Set window style including
+Configure the window style, including:
 - Always on top
 - Fixed window
 - Hide icon
