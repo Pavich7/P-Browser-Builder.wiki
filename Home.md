@@ -7,6 +7,6 @@ Dive into basic of P Browser Builder.
 - [Building your P Browser App](https://github.com/Pavich7/P-Browser-Builder/wiki/Building-your-P-Browser-App)
 ## Advanced guides
 Maximize knowledge and customize your P Browser Builder.
-
+- [Build Manager](https://github.com/Pavich7/P-Browser-Builder/wiki/Build-Manager)
 > [!NOTE]
 > More guides coming soon...
