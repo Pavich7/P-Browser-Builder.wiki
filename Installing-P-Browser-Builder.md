@@ -2,10 +2,10 @@
 ### Download P Browser Builder
 You can [download](https://github.com/Pavich7/P-Browser-Builder/releases) the latest release here.
 ### Installing P Browser Builder
-#### Install or update P Browser Builder using full installer and replace every application files.
+**Install or update P Browser Builder using full installer and replace every application files.** \
 Open `Install.P.Browser.Builder.exe` and follow installer instructions. You may be asked for running as admin.
 ### Updating P Browser Builder
-#### Introducing in Builder 8.2 You can update your P Browser Builder with smaller size using only patches.
+**Introducing in Builder 8.2 You can update your P Browser Builder with smaller size using only patches.** \
 Open `Update.P.Browser.Builder.exe` and follow installer instructions. You may be asked for running as admin.
 > [!IMPORTANT]
 > Using `Update.P.Browser.Builder.exe` only for updating from one newer version of your version.
