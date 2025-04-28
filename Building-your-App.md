@@ -13,6 +13,11 @@ The Test App allows fast building and runs separately from the main building pro
 ### Limitations
 Certain features, such as the Welcome Message, cannot run in the Test App.
 
+### Test Option
+You can customize your app in testing mode using these options.
+- Force offline websites while testing.
+- Enable DevTools while testing.
+
 ### Diagnostic
 P Browser Builder includes an internal diagnostic tool located in the Side Panel.  
 Once testing begins (within 5 seconds), you can monitor your app's RAM usage and overall RAM usage.  
@@ -40,4 +45,3 @@ You can configure P Browser Builder to perform specific actions after the buildi
 - (Advanced) Run custom actions:  
   Custom actions use the `Process.Start()` method. [Learn more...](https://www.thoughtco.com/how-to-use-processstart-in-vbnet-3424455)  
   **Use this feature at your own risk.**
-- Force offline websites while testing.
