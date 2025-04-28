@@ -6,8 +6,8 @@ Explore guides designed for both new and experienced users.
 
 Dive into the basics of P Browser Builder:
 - [Installing P Browser Builder](https://github.com/Pavich7/P-Browser-Builder/wiki/Installing-P-Browser-Builder)
-- [Customizing Your P Browser App](https://github.com/Pavich7/P-Browser-Builder/wiki/Customizing-your-P-Browser-App)
-- [Building Your P Browser App](https://github.com/Pavich7/P-Browser-Builder/wiki/Building-your-P-Browser-App)
+- [Customizing Your P Browser App](https://github.com/Pavich7/P-Browser-Builder/wiki/Customizing-your-App)
+- [Building Your P Browser App](https://github.com/Pavich7/P-Browser-Builder/wiki/Building-your-App)
 
 ## Advanced Guides
 
