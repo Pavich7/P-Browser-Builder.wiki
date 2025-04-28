@@ -35,6 +35,9 @@ You can enable and customize the following options:
 - Message Box Icon (Information or Warning)  
   *Requires Builder 9.3 or later.*
 
+### Disable startup logging
+When the P Browser App starts, the startup process logs are saved in the `\startlog` folder. You can disable by checking it.
+
 ## Browser
 
 This section includes tweaks for the Chromium browser.
