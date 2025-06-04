@@ -1,7 +1,7 @@
 # Building a P Browser App
 
-This guide focuses on testing and building the P Browser App.
-
+This guide focuses on testing and building the P Browser App. \
+For App customizing guide, you can find it [here](https://github.com/Pavich7/P-Browser-Builder/wiki/Customizing-your-App).
 > [!NOTE]
 > These processes require Builder Resource. You can find installation instructions [here](https://github.com/Pavich7/P-Browser-Builder/wiki/Installing-P-Browser-Builder#install-builder-resource).
 
