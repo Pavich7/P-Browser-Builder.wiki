@@ -19,9 +19,11 @@ You can convert files using various websites, such as:
 - [cloudconvert.com](https://cloudconvert.com/ico-converter)
 
 ### Offline Websites
-Introduced in Builder 9.2, this feature provides offline website support.  
+Introduced in **Builder 9.2**, this feature provides offline website support.  
 These websites are stored in local files and will load when your website is down or the client is disconnected.  
 A folder with an `index.html` file inside is required.
+
+If you have **Builder 9.7** or later, you can test your offline websites by clicking the **Play** button after selecting an offline website.
 
 ### Welcome Message
 Set a custom message to display in a message box when the user runs the app for the first time.
