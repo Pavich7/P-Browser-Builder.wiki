@@ -34,8 +34,7 @@ Set a custom message to display in a message box when the user runs the app for 
 You can enable and customize the following options:
 - Message Title
 - Message Description
-- Message Box Icon (Information or Warning)  
-  *Requires Builder 9.3 or later.*
+- Message Box Icon (Information or Warning)
 
 ### Disable startup logging
 When the P Browser App starts, the startup process logs are saved in the `\startlog` folder. You can disable by checking it.
@@ -49,6 +48,10 @@ Disable the context menu in the app (also known as the right-click menu).
 
 ### Custom User Agent
 Customize the browser's user agent for better website detection, especially if your website relies on user agent identification.
+
+### Enable Proxy
+Connect via an external proxy server. Please note that only proxies without authentication are currently supported. \
+*Requires Builder 9.9 or later.*
 
 ## Window
 
