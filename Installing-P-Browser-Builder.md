@@ -9,7 +9,7 @@ You can [download](https://github.com/Pavich7/P-Browser-Builder/releases) the la
 **Install or update P Browser Builder using the full installer and replace all application files.**  
 Open `Install.P.Browser.Builder.exe` and follow the installer instructions. You may be asked to run it as an administrator.
 
-### Updating P Browser Builder
+### Updating P Browser Builder *(deprecated)*
 **Introduced in Builder 8.2: You can update your P Browser Builder with a smaller-size patch.**  
 Open `Update.P.Browser.Builder.exe` and follow the installer instructions. You may be asked to run it as an administrator.
 
